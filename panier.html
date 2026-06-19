@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESAVE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icon-resave.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav>
+    <img src="assets/images/image.png" alt="Logo ReSave" class="petite-image-de-resave">
+    
+    <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="right" id="menu">
+        <a href="index.html ">ACCUEIL</a>
+        <a href="#concept">PRESENTATION</a>
+        <a href="contact.html">CONTACT</a>
+
+        <!-- 🛒 Bouton Panier -->
+        <button class="btn-panier" onclick="window.location.href='panier.html'">
+            🛒 Panier
+        </button>
+
+        <a href="https://www.instagram.om/resave_officiel?igsh=NHV5M3kydjc2YzY1" target="_blank">
+    <img src="assets/insta-logo.jpg" alt="Instagram" class="logo-insta">
+        </a>
+        
+    </div>
+        </nav>
+
+        
+    </header>
+        <section class="panier">
+        <h1 id="text-h1">Nos Paniers Disponibles</h1>
+        <p id="text-p">« Sauve Ta planète, sauve Ton assiette. »</p>
+        </section>
+        
+        <main class="paniers-grid">
+        <!-- Panier 1 : Maraîcher -->
+        <div class="panier-card" data-price="25">
+            <h3>Panier Maraîcher</h3>
+            <p class="description">Fruits et légumes de saison (invendus du jour).</p>
+            <span class="price">25 DH</span>
+            <div class="controls">
+                <button class="btn-qty minus">-</button>
+                <span class="qty">0</span>
+                <button class="btn-qty plus">+</button>
+            </div>
+        </div>
+
+        <!-- Panier 2 : Boulanger -->
+        <div class="panier-card" data-price="15">
+            <h3>Panier Boulanger</h3>
+            <p class="description">Assortiment de pains et viennoiseries fraîches.</p>
+            <span class="price">15 DH</span>
+            <div class="controls">
+                <button class="btn-qty minus">-</button>
+                <span class="qty">0</span>
+                <button class="btn-qty plus">+</button>
+            </div>
+        </div>
+
+        <!-- Panier 3 : Traiteur -->
+        <div class="panier-card" data-price="40">
+            <h3>Panier Traiteur</h3>
+            <p class="description">Plats cuisinés locaux à prix réduit.</p>
+            <span class="price">40 DH</span>
+            <div class="controls">
+                <button class="btn-qty minus">-</button>
+                <span class="qty">0</span>
+                <button class="btn-qty plus">+</button>
+            </div>
+        </div>
+    </main>
+
+    <section class="checkout-bar">
+        <p>Total : <span id="total-price">0</span> DH</p>
+        <button class="btn-order">Valider ma sélection responsable</button>
+    </section>
+
+    <script src="panier.js"></script>
+
+
+
+
+
+
+<script>
+const burger = document.querySelector(".burger");
+const menu = document.querySelector("header nav .right");
+const overlay = document.querySelector(".overlay");
+
+burger.addEventListener("click", () => {
+    menu.classList.toggle("active");
+    overlay.classList.toggle("active");
+});
+
+overlay.addEventListener("click", () => {
+    menu.classList.remove("active");
+    overlay.classList.remove("active");
+});
+</script>
+<script>
+gsap.from(".panier-card", {
+    stagger: 0.2,
+    y: 100,
+    opacity: 0,
+    duration: 1.2,
+    ease: "back.out(1.7)"
+});
+
+openBtn.addEventListener("click", function(e){
+
+    e.preventDefault();
+
+    modal.style.display = "block";
+
+    gsap.from(".modal-content",{
+        scale:0.7,
+        opacity:0,
+        duration:0.5,
+        ease:"back.out(1.7)"
+    });
+
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script>
+gsap.from(".checkout-bar", {
+    y: 100,
+    opacity: 0,
+    duration: 1,
+    delay: 0.8,
+    ease: "power3.out"
+});
+document.querySelectorAll(".btn-qty").forEach(btn => {
+
+    btn.addEventListener("click", () => {
+
+        gsap.fromTo(btn,
+
+            {
+                scale: 1
+            },
+
+            {
+                scale: 1.3,
+                duration: 0.15,
+                yoyo: true,
+                repeat: 1
+            }
+
+        );
+
+    });
+
+});
+gsap.to(".btn-order", {
+
+    scale: 1.05,
+
+    duration: 1,
+
+    repeat: -1,
+
+    yoyo: true,
+
+    ease: "power1.inOut"
+
+});
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESAVE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icon-resave.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav>
+    <img src="assets/images/image.png" alt="Logo ReSave" class="petite-image-de-resave">
+    
+    <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="right" id="menu">
+        <a href="index.html">ACCUEIL</a>
+        <a href="#concept">PRESENTATION</a>
+        <a href="contact.html">CONTACT</a>
+        <!-- 🛒 Bouton Panier -->
+        <button class="btn-panier" onclick="window.location.href='panier.html'">
+            🛒 Panier
+        </button>
+        <a href="https://www.instagram.com/resave_officiel?igsh=NHV5M3kydjc2YzY1" target="_blank">
+            <img src="assets/insta-logo.jpg" alt="Instagram" class="logo-insta">
+        </a>
+    </div>
+    <div class="overlay"></div>
+    </nav>
+  
+    </header>
+        <section class="presentation-first">
+            <div class="resave-presentation">
+                <h1 class="fade-up">Sauve Ta planète, sauve Ton assiette.</h1>
+                <p class="rejoignez fade-up">Rejoignez la plateforme de récupération d'invendus qui associe commerçants et citoyens.</p>
+            <div class="cta-group">
+                <a href="#" class="btn-primary" onclick="openPopup()">Trouver un panier</a>
+                <a href="#" class="btn-secondary" onclick="openPopup()">Je suis commerçant</a>
+            </div>
+            </div>
+            <div class="image-1">
+                 <img src="assets/sac.png" class="sac">
+            </div>
+        </section>
+
+        <!-- POPUP UNIQUE -->
+<div id="authPopup" class="popup-overlay">
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+
+        <!-- CONNEXION -->
+        <div id="loginForm">
+            <h2>Se connecter</h2>
+
+            <input type="email" placeholder="Adresse e-mail">
+            <input type="password" placeholder="Mot de passe">
+
+            <button>Connexion</button>
+
+            <div class="popup-links">
+                <a href="#" onclick="showForgot()">Mot de passe oublié ?</a>
+            </div>
+
+            <p class="signup-text">
+                Vous n'avez pas de compte ?
+                <a href="#" onclick="showSignup()">S'inscrire</a>
+            </p>
+        </div>
+
+        <!-- INSCRIPTION -->
+        <div id="signupForm" style="display:none;">
+            <h2>Créer un compte</h2>
+
+            <input type="text" placeholder="Nom complet">
+            <input type="email" placeholder="Adresse e-mail">
+            <input type="password" placeholder="Mot de passe">
+
+            <button>S'inscrire</button>
+
+            <p class="signup-text">
+                Déjà un compte ?
+                <a href="#" onclick="showLogin()">Se connecter</a>
+            </p>
+        </div>
+
+        <!-- MOT DE PASSE OUBLIÉ -->
+        <div id="forgotForm" style="display:none;">
+            <h2>Mot de passe oublié</h2>
+
+            <input type="email" placeholder="Votre adresse e-mail">
+
+            <button>Envoyer le lien</button>
+
+            <p class="signup-text">
+                <a href="#" onclick="showLogin()">Retour à la connexion</a>
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<section id="concept" class="features ">
+    <h2>Pourquoi choisir ReSave ?</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Clarté Totale</h3>
+            <p>Description claire des paniers par catégories pour éviter toute surprise.</p>
+        </div>
+
+        <div class="card">
+            <h3>Accessibilité Inclusive</h3>
+            <p>Disponible chez les grandes surfaces, restaurateurs et producteurs locaux.</p>
+        </div>
+
+        <div class="card">
+            <h3>Engagement Écologique</h3>
+            <p>Réduction du gaspillage alimentaire et diminution des emballages.</p>
+        </div>
+
+        <div class="card">
+            <h3>Économie Solidaire</h3>
+            <p>Des produits à bas prix tout en aidant les commerçants à fidéliser leurs clients.</p>
+        </div>
+
+        <div class="card">
+            <h3>Triple Impact RSE</h3>
+            <p>Une démarche économique, écologique et sociale au cœur du projet.</p>
+        </div>
+
+        <div class="card">
+            <h3>Solidarité Caritative</h3>
+            <p>Partenariats avec des associations pour renforcer l'aide alimentaire.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sensibilisation Active</h3>
+            <p>Contenus éducatifs sur le gaspillage alimentaire et la consommation responsable.</p>
+        </div>
+
+        <div class="card">
+            <h3>Identité Fondatrice</h3>
+            <p>Présentation de l'équipe fondatrice pour renforcer la confiance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Interactivité Sociale</h3>
+            <p>Actualités et publications autour du slogan « Sauve ta planète, sauve ton assiette ».</p>
+        </div>
+
+    </div>
+</section>
+<section class="Nos-Engagements">
+        <!-- Bloc 1 : Texte à gauche | Image à droite -->
+    <div class="eng-row">
+        <div class="eng-text">
+            <h2>1. Impact Économique</h2>
+            <p>Nous garantissons une <strong>accessibilité à tous</strong> avec une alimentation à bas prix. Cela permet également aux commerçants de <strong>fidéliser</strong> leur clientèle grâce à une image responsable.</p>
+        </div>
+        <div class="eng-img">
+            <img src="assets/economie.png" alt="Impact Économique">
+        </div>
+    </div>
+
+    <!-- Bloc 2 : Image à gauche | Texte à droite -->
+    <div class="eng-row reverse">
+        <div class="eng-text">
+            <h2>2. Impact Écologique</h2>
+            <p>ReSave agit concrètement pour la <strong>réduction du gaspillage alimentaire</strong>. Nous travaillons aussi sur la <strong>réduction des emballages</strong> directement chez nos partenaires.</p>
+        </div>
+        <div class="eng-img">
+            <img src="assets/ecologie.png" alt="Impact Écologique">
+        </div>
+    </div>
+
+    <!-- Bloc 3 : Texte à gauche | Image à droite -->
+    <div class="eng-row">
+        <div class="eng-text">
+            <h2>3. Impact Social</h2>
+            <p>Nous créons des <strong>partenariats avec des associations caritatives</strong>. Notre mission est aussi de <strong>sensibiliser le grand public</strong> et les partenaires envers le gaspillage.</p>
+        </div>
+        <div class="eng-img">
+            <img src="assets/social.png" alt="Impact Social">
+        </div>
+    </div>
+
+</section>
+    <footer>
+        <p>&copy; 2026 ReSave - Un choix intelligent, économique et responsable.</p>
+    </footer>
+
+<script>
+function openPopup() {
+    document.getElementById("authPopup").style.display = "flex";
+    showLogin();
+}
+
+function closePopup() {
+    document.getElementById("authPopup").style.display = "none";
+}
+
+function showLogin() {
+    document.getElementById("loginForm").style.display = "block";
+    document.getElementById("signupForm").style.display = "none";
+    document.getElementById("forgotForm").style.display = "none";
+}
+
+function showSignup() {
+    document.getElementById("loginForm").style.display = "none";
+    document.getElementById("signupForm").style.display = "block";
+    document.getElementById("forgotForm").style.display = "none";
+}
+
+function showForgot() {
+    document.getElementById("loginForm").style.display = "none";
+    document.getElementById("signupForm").style.display = "none";
+    document.getElementById("forgotForm").style.display = "block";
+}
+</script>
+
+<script>
+
+const burger = document.querySelector(".burger");
+const menu = document.querySelector(".right");
+const overlay = document.querySelector(".overlay");
+
+// ouvrir / fermer
+burger.addEventListener("click", () => {
+
+    menu.classList.toggle("active");
+    overlay.classList.toggle("active");
+
+});
+
+// fermer quand on clique sur le fond noir
+
+overlay.addEventListener("click", () => {
+
+    menu.classList.remove("active");
+    overlay.classList.remove("active");
+
+});
+
+// fermer quand on clique sur un lien
+
+document.querySelectorAll(".right a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        menu.classList.remove("active");
+        overlay.classList.remove("active");
+
+    });
+
+});
+
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+// Animation du logo
+gsap.from(".petite-image-de-resave", {
+    duration: 1.5,
+    y: -50,
+    opacity: 0,
+    rotation: -360,
+    ease: "back.out(1.7)"
+});
+
+// Animation du titre
+gsap.from(".resave-presentation h1", {
+    duration: 1,
+    x: -100,
+    opacity: 0
+});
+
+// Animation du texte
+gsap.from(".rejoignez", {
+    duration: 1,
+    x: 100,
+    opacity: 0,
+    delay: 0.5
+});
+
+// Animation du sac
+
+
+gsap.to(".sac", {
+    opacity: 0,
+    y: -150,
+    rotation: 15,
+    scale: 0.8,
+    ease: "none",
+
+    scrollTrigger: {
+        trigger: ".presentation-first",
+        start: "top top",
+        end: "bottom -200",
+        scrub: true
+    }
+});
+
+// Animation des boutons
+gsap.from(".btn-primary, .btn-secondary", {
+    duration: 1,
+    y: 50,
+    opacity: 0,
+    stagger: 0.2,
+    delay: 1
+});
+
+// Animation des cartes au scroll
+gsap.utils.toArray(".card").forEach(card => {
+    gsap.from(card, {
+        scrollTrigger: {
+            trigger: card,
+            start: "top 80%"
+        },
+        y: 100,
+        opacity: 0,
+        duration: 1
+    });
+});
+
+// Animation des blocs Engagements
+
+
+
+
+gsap.utils.toArray(".eng-row").forEach(row => {
+
+    const text = row.querySelector(".eng-text");
+    const image = row.querySelector(".eng-img");
+
+    const reverse = row.classList.contains("reverse");
+
+    ScrollTrigger.create({
+
+        trigger: row,
+        start: "top 80%",
+
+        onEnter: () => {
+
+            gsap.fromTo(
+
+                text,
+
+                {
+                    x: reverse ? 150 : -150,
+                    opacity: 0
+                },
+
+                {
+                    x: 0,
+                    opacity: 1,
+                    duration: 1,
+                    ease: "power3.out"
+                }
+
+            );
+
+            gsap.fromTo(
+
+                image,
+
+                {
+                    x: reverse ? -150 : 150,
+                    rotation: reverse ? -10 : 10,
+                    opacity: 0
+                },
+
+                {
+                    x: 0,
+                    rotation: 0,
+                    opacity: 1,
+                    duration: 1.2,
+                    ease: "back.out(1.7)"
+                }
+
+            );
+
+        },
+
+        onEnterBack: () => {
+
+            gsap.fromTo(
+
+                text,
+
+                {
+                    x: reverse ? -150 : 150,
+                    opacity: 0
+                },
+
+                {
+                    x: 0,
+                    opacity: 1,
+                    duration: 1,
+                    ease: "power3.out"
+                }
+
+            );
+
+            gsap.fromTo(
+
+                image,
+
+                {
+                    x: reverse ? 150 : -150,
+                    rotation: reverse ? 10 : -10,
+                    opacity: 0
+                },
+
+                {
+                    x: 0,
+                    rotation: 0,
+                    opacity: 1,
+                    duration: 1.2,
+                    ease: "back.out(1.7)"
+                }
+
+            );
+
+        }
+
+    });
+
+});
+
+</script>
+<script>
+
+gsap.utils.toArray(".card").forEach((card) => {
+
+    gsap.fromTo(card,
+    {
+        opacity: 0,
+        y: 100
+    },
+    {
+        opacity: 1,
+        y: 0,
+        duration: 1,
+
+        scrollTrigger: {
+            trigger: card,
+            start: "top 80%",
+            end: "bottom 20%",
+            toggleActions: "play reverse play reverse"
+        }
+    });
+
+});
+</script>
+<script>
+gsap.utils.toArray(".animate").forEach((section) => {
+
+    gsap.fromTo(section,
+    {
+        opacity: 0,
+        y: 100
+    },
+    {
+        opacity: 1,
+        y: 0,
+        duration: 1,
+
+        scrollTrigger: {
+            trigger: section,
+            start: "top 80%",
+            end: "bottom 20%",
+            toggleActions: "play reverse play reverse"
+        }
+    });
+
+});
+</script>
+
+
+
+
+</body>
+
+
+</html>

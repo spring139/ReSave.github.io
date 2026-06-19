@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESAVE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icon-resave.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav>
+    <img src="assets/images/image.png" alt="Logo ReSave" class="petite-image-de-resave">
+    
+    <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="right" id="menu">
+        <a href="index.html ">ACCUEIL</a>
+        <a href="#concept">PRESENTATION</a>
+        <a href="contact.html">CONTACT</a>
+        <!-- 🛒 Bouton Panier -->
+        <button class="btn-panier" onclick="window.location.href='panier.html'">
+            🛒 Panier
+        </button>
+
+        <a href="https://www.instagram.om/resave_officiel?igsh=NHV5M3kydjc2YzY1" target="_blank">
+            <img src="assets/insta-logo.jpg" alt="Instagram" class="logo-insta">
+        </a>
+        
+    </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Section Questions Fréquentes (Q&A) -->
+        <section id="faq" class="section-container">
+            <h2 class="title-blue">Questions Fréquentes</h2>
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h3>Comment savoir ce qu'il y a dans mon panier ?</h3>
+                <p>Contrairement à la concurrence, ReSave offre une <strong>description claire des paniers par catégories</strong>. Vous savez exactement ce que vous achetez.</p>
+                </div>
+                <div class="faq-card">
+                    <h3>L'application est-elle facile à utiliser ?</h3>
+                    <p>Oui, ReSave propose une <strong>approche plus instinctive et facile d'utilisation</strong> que d'autres solutions comme Food Hero.</p>
+                </div>
+                <div class="faq-card">
+                    <h3>Qui sont vos partenaires ?</h3>
+                    <p>Nous sommes présents chez les <strong>grandes surfaces, les restaurateurs et les producteurs locaux</strong>.</p>
+                </div>
+            </div>
+        </section>
+        
+  <!-- Section Contactez nos experts -->
+        <section id="experts" class="section-container bg-light">
+            <h2 class="title-green">Contactez nos experts</h2>
+            <p class="subtitle">Une équipe dédiée pour un projet engagé et responsable.</p>
+            <div class="expert-grid">
+                <div class="expert-item">
+                    <div class="icon-circle yellow"></div>
+                    <h4>Partenariats & Ventes</h4>
+                    <p>Contactez notre <strong>Responsable Commercial</strong> pour inscrire votre commerce.</p>
+                    <p>commercial@resave.com</p>
+                </div>
+                <div class="expert-item">
+                    <div class="icon-circle blue"></div>
+                    <h4>Support Technique</h4>
+                    <p>Contactez notre <strong>Responsable Informatique</strong> pour tout problème avec l'application.</p>
+                    <p>informatique@resave.com</p>
+                </div>
+                <div class="expert-item">
+                    <div class="icon-circle green"></div>
+                    <h4>Community Manager</h4>
+                    <p>Contactez notre <strong>Community Manager</strong> pour vos questions média.</p>
+                    <p>community@resave.com</p>
+                </div>
+                <div class="expert-item">
+                    <div class="icon-circle blue"></div>
+                    <h4>Administration</h4>
+                    <p>Contactez notre <strong>Manager et responsable financier</strong> pour les questions de gestion.</p>
+                    <p>direction@resave.com</p>
+                </div>
+            </div>
+            <div class="icon-circle yellow">
+                    <p class="btn-contact">ou clic sur le bouton <a href="" id="openContact">CONTACT</a></p>
+                </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 ReSave - Un choix intelligent, économique et responsable.</p>
+    </footer>
+        
+<!-- CONTACT POPUP -->
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <h2 id="form">Contactez-nous</h2>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Nom" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Sujet" required>
+            <textarea placeholder="Message" rows="5" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+    const modal = document.getElementById("contactModal");
+    const openBtn = document.getElementById("openContact");
+    const closeBtn = document.querySelector(".close");
+
+    // Ouvrir popup
+    openBtn.addEventListener("click", function(e){
+        e.preventDefault();
+        modal.style.display = "block";
+    });
+
+    // Fermer popup
+    closeBtn.addEventListener("click", function(){
+        modal.style.display = "none";
+    });
+
+    // clic dehors
+    window.addEventListener("click", function(e){
+        if(e.target === modal){
+            modal.style.display = "none";
+        }
+    });
+
+    // submit form
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+        e.preventDefault();
+        alert("Message envoyé !");
+        modal.style.display = "none";
+        this.reset();
+    });
+
+});
+</script>
+
+<script>
+const burger = document.querySelector(".burger");
+const menu = document.querySelector("header nav .right");
+const overlay = document.querySelector(".overlay");
+
+burger.addEventListener("click", () => {
+    menu.classList.toggle("active");
+    overlay.classList.toggle("active");
+});
+
+overlay.addEventListener("click", () => {
+    menu.classList.remove("active");
+    overlay.classList.remove("active");
+});
+</script>
+
+
+
+
+
+</body>
+</html>
